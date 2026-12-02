@@ -1,4 +1,3 @@
-
 <?xml version="1.0"?>
 <package format="3">
   <name>rehabot_kids</name>
@@ -12,6 +11,17 @@
   <exec_depend>rclpy</exec_depend>
   <exec_depend>hri_client</exec_depend>
   <exec_depend>simple_hri_interfaces</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>rsocial_robots</exec_depend>
+  <exec_depend>camera</exec_depend>
+  <exec_depend>vff_control</exec_depend>
+  <exec_depend>fsm_calling_person</exec_depend>
+  <exec_depend>simple_hri</exec_depend>
 
   <export>
     <build_type>ament_python</build_type>
