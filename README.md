@@ -1,4 +1,4 @@
-# Rehabot Kids
+# Rehabot kids
 
 Robot móvil asistencial de acompañamiento y estimulación cognitiva para niños con TEA, basado en **TurtleBot 4** y **ROS 2** (integrado en el workspace **Pixi** `rsocial` según `rodperex/rsocial`).
 
